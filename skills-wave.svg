@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 232" width="1000" height="232" role="img" aria-label="Sandra Kettidathil Chandy, Software Engineering and Applied AI">
+<defs><linearGradient id="ink"><stop stop-color="#101729"/><stop offset="1" stop-color="#192447"/></linearGradient><linearGradient id="wave"><stop stop-color="#70eed9" stop-opacity="0"/><stop offset=".4" stop-color="#70eed9"/><stop offset="1" stop-color="#b398ff"/></linearGradient></defs>
+<style>@keyframes drift{to{transform:translateY(9px)}}@keyframes flow{to{stroke-dashoffset:-425}} .pulse{animation:flow 5s linear infinite} @media(prefers-reduced-motion:no-preference){.line{animation:drift 3s ease-in-out infinite alternate}}@media(prefers-reduced-motion:reduce){.pulse{animation:none}}</style>
+<rect width="1000" height="232" rx="18" fill="url(#ink)"/>
+<path class="line" style="animation-delay:-0s" d="M555 110 C680 60 705 298 812 106 S960 224 1030 84" fill="none" stroke="url(#wave)" opacity=".65"/>
+<path class="line" style="animation-delay:-0.14s" d="M555 112 C680 65 705 290 812 103 S960 217 1030 89" fill="none" stroke="url(#wave)" opacity=".65"/>
+<path class="line" style="animation-delay:-0.28s" d="M555 114 C680 70 705 282 812 100 S960 210 1030 94" fill="none" stroke="url(#wave)" opacity=".65"/>
+<path class="pulse" style="animation-delay:-0.58s" d="M555 114 C680 70 705 282 812 100 S960 210 1030 94" fill="none" stroke="#bafff2" stroke-width="4" stroke-linecap="round" stroke-dasharray="1 424"/>
+<path class="line" style="animation-delay:-0.42000000000000004s" d="M555 116 C680 75 705 274 812 97 S960 203 1030 99" fill="none" stroke="url(#wave)" opacity=".65"/>
+<path class="line" style="animation-delay:-0.56s" d="M555 118 C680 80 705 266 812 94 S960 196 1030 104" fill="none" stroke="url(#wave)" opacity=".65"/>
+<path class="line" style="animation-delay:-0.7000000000000001s" d="M555 120 C680 85 705 258 812 91 S960 189 1030 109" fill="none" stroke="url(#wave)" opacity=".65"/>
+<path class="line" style="animation-delay:-0.8400000000000001s" d="M555 122 C680 90 705 250 812 88 S960 182 1030 114" fill="none" stroke="url(#wave)" opacity=".65"/>
+<path class="line" style="animation-delay:-0.9800000000000001s" d="M555 124 C680 95 705 242 812 85 S960 175 1030 119" fill="none" stroke="url(#wave)" opacity=".65"/>
+<path class="line" style="animation-delay:-1.12s" d="M555 126 C680 100 705 234 812 82 S960 168 1030 124" fill="none" stroke="url(#wave)" opacity=".65"/>
+<path class="line" style="animation-delay:-1.2600000000000002s" d="M555 128 C680 105 705 226 812 79 S960 161 1030 129" fill="none" stroke="url(#wave)" opacity=".65"/>
+<path class="pulse" style="animation-delay:-2.61s" d="M555 128 C680 105 705 226 812 79 S960 161 1030 129" fill="none" stroke="#bafff2" stroke-width="4" stroke-linecap="round" stroke-dasharray="1 424"/>
+<path class="line" style="animation-delay:-1.4000000000000001s" d="M555 130 C680 110 705 218 812 76 S960 154 1030 134" fill="none" stroke="url(#wave)" opacity=".65"/>
+<path class="line" style="animation-delay:-1.54s" d="M555 132 C680 115 705 210 812 73 S960 147 1030 139" fill="none" stroke="url(#wave)" opacity=".65"/>
+<path class="line" style="animation-delay:-1.6800000000000002s" d="M555 134 C680 120 705 202 812 70 S960 140 1030 144" fill="none" stroke="url(#wave)" opacity=".65"/>
+<path class="line" style="animation-delay:-1.8200000000000003s" d="M555 136 C680 125 705 194 812 67 S960 133 1030 149" fill="none" stroke="url(#wave)" opacity=".65"/>
+<path class="line" style="animation-delay:-1.9600000000000002s" d="M555 138 C680 130 705 186 812 64 S960 126 1030 154" fill="none" stroke="url(#wave)" opacity=".65"/>
+<path class="line" style="animation-delay:-2.1s" d="M555 140 C680 135 705 178 812 61 S960 119 1030 159" fill="none" stroke="url(#wave)" opacity=".65"/>
+<path class="line" style="animation-delay:-2.24s" d="M555 142 C680 140 705 170 812 58 S960 112 1030 164" fill="none" stroke="url(#wave)" opacity=".65"/>
+<path class="pulse" style="animation-delay:-4.64s" d="M555 142 C680 140 705 170 812 58 S960 112 1030 164" fill="none" stroke="#bafff2" stroke-width="4" stroke-linecap="round" stroke-dasharray="1 424"/>
+<path class="line" style="animation-delay:-2.3800000000000003s" d="M555 144 C680 145 705 162 812 55 S960 105 1030 169" fill="none" stroke="url(#wave)" opacity=".65"/>
+<path class="line" style="animation-delay:-2.5200000000000005s" d="M555 146 C680 150 705 154 812 52 S960 98 1030 174" fill="none" stroke="url(#wave)" opacity=".65"/>
+<path class="line" style="animation-delay:-2.66s" d="M555 148 C680 155 705 146 812 49 S960 91 1030 179" fill="none" stroke="url(#wave)" opacity=".65"/>
+<path class="line" style="animation-delay:-2.8000000000000003s" d="M555 150 C680 160 705 138 812 46 S960 84 1030 184" fill="none" stroke="url(#wave)" opacity=".65"/>
+<path class="line" style="animation-delay:-2.9400000000000004s" d="M555 152 C680 165 705 130 812 43 S960 77 1030 189" fill="none" stroke="url(#wave)" opacity=".65"/>
+<path class="line" style="animation-delay:-3.08s" d="M555 154 C680 170 705 122 812 40 S960 70 1030 194" fill="none" stroke="url(#wave)" opacity=".65"/>
+<g font-family="Arial, sans-serif"><text x="46" y="89" fill="#83f4df" font-size="17" font-weight="bold" letter-spacing="2.5">SOFTWARE ENGINEERING  /  APPLIED AI</text><text x="44" y="150" fill="#f6f7ff" font-size="43" font-weight="bold" letter-spacing="-1">Sandra Kettidathil Chandy</text></g></svg>
